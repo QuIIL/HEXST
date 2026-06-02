@@ -180,6 +180,14 @@ Please refer to the original repositories, papers, and dataset webpage for licen
 
 ---
 
+## License
+
+This repository is released under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).  
+Commercial use is not permitted. Non-commercial research and educational use is permitted with appropriate attribution.  
+This license applies only to the original HEXST source code in this repository. Third-party resources are subject to their own licenses and usage restrictions.  
+
+---
+
 ## Citation
 
 If you find this repository useful, please cite HEXST:
