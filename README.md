@@ -1,7 +1,8 @@
 # HEXST: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction
 
-[![Framework](https://img.shields.io/badge/Framework-PyTorch-orange)](#installation)
+[![Paper](https://img.shields.io/badge/Paper-ICML%202026-blue)](https://icml.cc/virtual/2026/poster/63655)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.04682-b31b1b.svg)](https://arxiv.org/abs/2605.04682)
+[![Framework](https://img.shields.io/badge/Framework-PyTorch-orange)](#installation)
 
 Official implementation of  HEXST, a geometry-aligned Transformer for spatial gene expression prediction from histology.
 
@@ -104,7 +105,7 @@ villacampa_mouse_brain.yaml
 
 ## Training
 
-Train HEXST on a single SpaRED dataset:
+Train HEXST on a single dataset:
 
 ```bash
 python train.py \
