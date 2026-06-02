@@ -1,0 +1,5 @@
+loss:
+  type:
+    name: "IF"
+    img: 1.0
+    feat: 0.1

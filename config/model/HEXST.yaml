@@ -1,0 +1,7 @@
+model:
+  name: "HEXST"
+  img_dim: 1024
+  feat_dim: 3072
+  hidden_dim: 512
+  num_genes: null
+  dropout: 0.2

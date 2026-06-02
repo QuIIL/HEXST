@@ -1,0 +1,42 @@
+tag: ""
+
+data:
+  project: null
+  base_path: "/data/SpaRED_cache"
+  save_dir: "./results"
+  pred_save_dir: "/data/SpaRED_pred/HEXST"
+  img_size: 224
+  num_workers: 4
+
+train:
+  epochs: 50
+  batch_size: 1
+  num_workers: 8
+  lr: 0.0004
+  weight_decay: 0.0001
+  cosine_scheduler: true
+  warmup_epochs: 5
+  seed: 42
+
+model:
+  name: "HEXST"
+  img_dim: 1024
+  feat_dim: 3072
+  hidden_dim: 512
+  num_genes: null  # 32 or 128
+  dropout: 0.2
+
+loss:
+  function:
+    name: "MSEPL"
+    MSE: 0.001
+    PL: 1.0
+  type:
+    name: "IF"
+    img: 1.0
+    feat: 0.1
+  mode:
+    name: "DIOR"
+    regression: 1.0
+    differential: 0.1
+

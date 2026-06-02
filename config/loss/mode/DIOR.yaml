@@ -1,0 +1,5 @@
+loss:
+  mode:
+    name: "DIOR"
+    regression: 1.0
+    differential: 0.1
