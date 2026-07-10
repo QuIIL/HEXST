@@ -193,11 +193,11 @@ This license applies only to the original HEXST source code in this repository. 
 If you find this repository useful, please cite HEXST:
 
 ```bibtex
-@article{byeon2026hexst,
-  title   = {HEXST: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction},
-  author  = {Byeon, Keunho and Kwak, Jin Tae},
-  journal = {arXiv preprint arXiv:2605.04682},
-  year    = {2026}
+@inproceedings{byeon2026hexst,
+  title={HEXST: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction},
+  author={Byeon, Keunho and Kwak, Jin Tae},
+  booktitle={Forty-third International Conference on Machine Learning},
+  year={2026}
 }
 ```
 
