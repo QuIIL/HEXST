@@ -1,6 +1,6 @@
 # HEXST: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction
 
-[![Paper](https://img.shields.io/badge/Paper-ICML%202026-blue)](https://icml.cc/virtual/2026/poster/63655)
+[![Paper](https://img.shields.io/badge/Paper-ICML%202026-blue)](https://proceedings.mlr.press/v306/byeon26a.html)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.04682-b31b1b.svg)](https://arxiv.org/abs/2605.04682)
 [![Framework](https://img.shields.io/badge/Framework-PyTorch-orange)](#installation)
 
@@ -194,11 +194,19 @@ If you find this repository useful, please cite HEXST:
 
 ```bibtex
 @inproceedings{byeon2026hexst,
-  title={HEXST: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction},
-  author={Byeon, Keunho and Kwak, Jin Tae},
-  booktitle={Forty-third International Conference on Machine Learning},
-  year={2026}
+  title = 	 {{HEXST}: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction},
+  author =       {Byeon, Keunho and Kwak, Jin Tae},
+  booktitle = 	 {Proceedings of the 43rd International Conference on Machine Learning},
+  pages = 	 {10372--10394},
+  year = 	 {2026},
+  volume = 	 {306},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {06--11 Jul},
+  publisher =    {PMLR},
+  pdf = 	 {https://raw.githubusercontent.com/mlresearch/v306/main/assets/byeon26a/byeon26a.pdf},
+  url = 	 {https://proceedings.mlr.press/v306/byeon26a.html},
 }
+
 ```
 
 ---
